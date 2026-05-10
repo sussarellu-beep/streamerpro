@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: StreamerPro documentation
+    url: https://www.streamerpro.fr/documentation
+    about: Read the official StreamerPro documentation.
+  - name: StreamerPro support forum
+    url: https://www.streamerpro.fr/forum
+    about: Ask questions and read community answers.
+  - name: StreamerPro contact
+    url: https://www.streamerpro.fr/#contact
+    about: Contact StreamerPro support directly.
